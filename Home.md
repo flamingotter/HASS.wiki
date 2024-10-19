@@ -14,6 +14,8 @@ While developing our smart home over the years I have tried to hold some princip
 
 Components have been organized in a way the make management and automation make sense. Today things are groups by area, such as by room, house floor, outside and system.
 
+
+
 * House Floors group the room on the respective floor. (example: 1st, 2nd, and basement)
 * Rooms group the smart components and automations (example: Kitchen - lights, thermostat, blinds, motion, vacuum and door sensors)
 * Outside groups the outdoor camera and automations the trigger notification of motion and doorbell presses.
