@@ -1,1 +1,1 @@
-Should you encounter problem or would like to suggest a feature, please submit [here.] (https://github.com/flamingotter/HASS/issues/new)
+Should you encounter a problem or would like to suggest a feature, please submit [here.] (https://github.com/flamingotter/HASS/issues/new)
