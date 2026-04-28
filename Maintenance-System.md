@@ -7,7 +7,7 @@ To ensure our home runs smoothly, we have implemented an automated logging syste
 The system uses a centralized script called `system_log_maintenance_task` to record completion of tasks. 
 
 ### The Maintenance Log
-All completed tasks are appended to a CSV file located at `climate_control_log.csv`. 
+All completed tasks are appended to a CSV file located at `maintenance_log.csv`. 
 *   **Format**: `"Date","Time","Task Name","Status"`
 *   **Storage**: Stored locally on the Home Assistant host for easy export or visualization.
 
