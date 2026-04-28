@@ -20,7 +20,6 @@ We currently track several critical systems:
 1.  **HVAC Filter**: Reminder and logging for air filter changes.
 2.  **Water Filter**: Tracking the replacement of our home water filtration system.
 3.  **Generator Test**: Ensuring the backup generator is tested regularly.
-4.  **3D Printer Maintenance**: Logging lubrication and filter changes for the Bambu Lab P1S.
 
 ---
 
