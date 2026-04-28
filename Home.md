@@ -1,22 +1,39 @@
-# The Guide to Our Smart Home.
+# The Guide to Our Smart Home
 
-## How Everything Works Together.
+Welcome to the documentation for our Home Assistant deployment. This wiki serves as a detailed guide to how our home is connected, automated, and maintained.
 
-There are a lot of of components that work together to make our home "Smart". Sensors, cameras, voice assistants, lights, switches, locks, thermostats and Home Assistant (HA) 🔨, that is the glue holds everything together. Our home current has around 40 different integration the work together, via HA, to hopefully make our lives better.
+## Core Principles
 
-While developing our smart home over the years I have tried to hold some principles to place to guide the implementation. 
+While developing our smart home over the years, we have followed these guiding principles:
 
-* Seamlessness - Happening without the occupant knowing and without interaction.
-* Accessible - Critical components always work. Not internet dependent, can be used by a guest or house/pet sitter and when other components fail.
-* Helpful - If not helpful then why is it there?
+*   **Seamlessness**: Automations should happen without the occupant knowing and without requiring interaction.
+*   **Accessible**: Critical components must always work. The system should not be internet-dependent and must be usable by guests, house/pet sitters, or when other components fail.
+*   **Helpful**: Every automation and component must provide tangible value.
 
-## How components and automation are organized.
+## System Overview
 
-Components have been organized in a way the make management and automation make sense. Today things are groups by area, such as by room, house floor, outside and system.
+Our smart home is powered by **Home Assistant** acting as the central "brain" or glue that holds everything together.
 
+### [Infrastructure](Infrastructure)
+Detailed information about our hardware (Shuttle DS61) and the Docker-based software stack including MariaDB, InfluxDB, MQTT, and Node-RED.
 
+### [Automations & Intelligence](Automations)
+An overview of our automation philosophy and the specialized "engines" that handle appliance alerts, system maintenance, and AI-powered notifications.
 
-* House Floors group the room on the respective floor. (example: 1st, 2nd, and basement)
-* Rooms group the smart components and automations (example: Kitchen - lights, thermostat, blinds, motion, vacuum and door sensors)
-* Outside groups the outdoor camera and automations the trigger notification of motion and doorbell presses.
-* System is anything that doesn't fit in the above categories or supports an action that effect the whole home. (example: Alarm panel, trash day notification, etc...)
+---
+
+## Home Areas
+
+Documentation is organized by area to reflect how we interact with the home:
+
+*   **[Kitchen](Area-Kitchen)**: Zooz ZEN35 Scene Controllers and AI-powered motion snapshots.
+*   **[Main Bedroom](Area-Main-Bedroom)**: Wakeup/Bedtime routines and device charging checks.
+*   **[Office](Area-Office)**: Scene management and "On Air" status for productivity.
+*   **[Garage & Entry](Area-Garage)**: "Shuttle Bay" monitoring and smart auto-locking for the man door.
+*   **[3D Printing](3D-Printing)**: Integration with the Bambu Lab P1S, including safety and monitoring.
+*   **[Boudoir](Area-Boudoir)**: Motion-based lighting and comfort logic.
+
+---
+
+## [Maintenance & Logging](Maintenance-System)
+How we track home maintenance (HVAC, Water Filters, etc.) using automated logging to CSV.
